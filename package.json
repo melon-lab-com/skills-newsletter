@@ -1,0 +1,16 @@
+{
+  "name": "newsletter",
+  "version": "1.0.0",
+  "description": "Daily AI Newsletter generator for Melon Claw",
+  "main": "generate.js",
+  "scripts": {
+    "start": "node generate.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.7",
+    "cheerio": "^1.0.0-rc.12",
+    "feedparser": "^2.2.10",
+    "node-fetch": "^3.3.2"
+  },
+  "license": "ISC"
+}
